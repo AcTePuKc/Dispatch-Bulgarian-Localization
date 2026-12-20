@@ -42,7 +42,7 @@ jobs:
               mod_id="$NEXUS_MOD_ID_DISPATCH_BG"
               file_id="${NEXUS_FILE_ID_DISPATCH_BG:-}"
               echo "version=${tag#v}" >> "$GITHUB_OUTPUT"
-              echo "display_name=Dispatch - Български превод - Сезон 1" >> "$GITHUB_OUTPUT"
+              echo "display_name=Dispatch - Bulgarian Translation - Season 1" >> "$GITHUB_OUTPUT"
               ;;
             *)
               echo "Unsupported release tag '$tag'. Expected v*." >&2
