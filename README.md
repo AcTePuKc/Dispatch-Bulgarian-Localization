@@ -19,9 +19,13 @@ do not use IO Store, `.utoc`/`.ucas`, or retoc for this project.
 
 ## Current priority
 
-Episode 101 was imported as the trusted completed translation.
+The Bulgarian translation for Season 1 (Episodes 101–108, Shared, and
+OtherContent) is complete and available in the first public beta release.
 
-Episode 102 was imported from the old work, but it needs heavy Bulgarian QA, especially speaker/player gender agreement and informal/formal address consistency.
+The remaining work is quality assurance: checking the translated strings
+in-game across story branches, confirming terminology and character voices,
+and recording any known fallback-to-English cases. These checks do not mean
+that the translation itself is unfinished.
 
 ## Translation decisions and FAQ
 
@@ -98,4 +102,5 @@ python .\tools\build_gender_context.py `
 - Edit `working/<target>.bg.json`.
 - Preserve `key`, `source`, placeholders, tags, carets, line breaks, and escaped sequences.
 - For Dispatch, keep the shipped folder override as `ru` unless the game exposes Bulgarian as a selectable culture.
-- Treat episode 102 as draft quality until manually reviewed in-game.
+- Treat in-game QA findings as follow-up corrections to the completed Season 1
+  translation.
