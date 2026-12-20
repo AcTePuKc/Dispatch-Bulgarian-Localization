@@ -1,0 +1,126 @@
+name: Publish GitHub Release to Nexus
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: GitHub Release tag to upload to Nexus
+        required: true
+        default: v0.1.0-beta.1
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nexus-publish-${{ github.event_name == 'workflow_dispatch' && inputs.release_tag || github.event.release.tag_name }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      NEXUS_API_KEY: ${{ secrets.NEXUS_API_KEY }}
+      NEXUS_GAME_DOMAIN: dispatch
+      NEXUS_MOD_ID_DISPATCH_BG: ${{ secrets.NEXUS_MOD_ID_DISPATCH_BG }}
+      NEXUS_FILE_ID_DISPATCH_BG: ${{ secrets.NEXUS_FILE_ID_DISPATCH_BG }}
+
+    steps:
+      - name: Checkout uploader script
+        uses: actions/checkout@v4
+
+      - name: Resolve mod from release tag
+        id: mod
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag='${{ github.event_name == 'workflow_dispatch' && inputs.release_tag || github.event.release.tag_name }}'
+
+          case "$tag" in
+            v*)
+              mod_id="$NEXUS_MOD_ID_DISPATCH_BG"
+              file_id="${NEXUS_FILE_ID_DISPATCH_BG:-}"
+              echo "version=${tag#v}" >> "$GITHUB_OUTPUT"
+              echo "display_name=Dispatch - Български превод - Сезон 1" >> "$GITHUB_OUTPUT"
+              ;;
+            *)
+              echo "Unsupported release tag '$tag'. Expected v*." >&2
+              exit 1
+              ;;
+          esac
+
+          if [[ -z "$mod_id" ]]; then
+            echo "Nexus mod ID secret is missing for tag '$tag'." >&2
+            exit 1
+          fi
+
+          {
+            printf 'NEXUS_GAME_SCOPED_MOD_ID=%s\n' "$mod_id"
+            printf 'NEXUS_FILE_ID=%s\n' "$file_id"
+            printf 'RELEASE_TAG=%s\n' "$tag"
+          } >> "$GITHUB_ENV"
+
+      - name: Validate Nexus mod before any file upload
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$NEXUS_API_KEY" ]]; then
+            echo "NEXUS_API_KEY is missing." >&2
+            exit 1
+          fi
+          if [[ -z "$NEXUS_GAME_SCOPED_MOD_ID" ]]; then
+            echo "Nexus mod ID secret is missing for this release tag. NO FILE UPLOAD WAS ATTEMPTED." >&2
+            exit 1
+          fi
+
+          status=$(curl --silent --show-error --output nexus-mod.json --write-out '%{http_code}' \
+            --header "apikey: $NEXUS_API_KEY" \
+            "https://api.nexusmods.com/v3/games/$NEXUS_GAME_DOMAIN/mods/$NEXUS_GAME_SCOPED_MOD_ID")
+
+          if [[ "$status" != "200" ]]; then
+            echo "Nexus mod preflight returned HTTP $status. NO FILE UPLOAD WAS ATTEMPTED." >&2
+            cat nexus-mod.json >&2 || true
+            exit 1
+          fi
+
+      - name: Download the single ZIP asset from this GitHub Release
+        id: asset
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p release-assets
+          gh release download "$RELEASE_TAG" --pattern '*.zip' --dir release-assets
+
+          mapfile -t zips < <(find release-assets -maxdepth 1 -type f -name '*.zip' -print)
+          if [[ ${#zips[@]} -ne 1 ]]; then
+            echo "Expected exactly one ZIP asset on the GitHub Release; found ${#zips[@]}." >&2
+            printf '%s\n' "${zips[@]:-}" >&2
+            exit 1
+          fi
+          echo "path=${zips[0]}" >> "$GITHUB_OUTPUT"
+
+      - name: Bootstrap first Nexus file
+        if: ${{ env.NEXUS_FILE_ID == '' }}
+        env:
+          RELEASE_ASSET: ${{ steps.asset.outputs.path }}
+          MOD_VERSION: ${{ steps.mod.outputs.version }}
+          MOD_DISPLAY_NAME: ${{ steps.mod.outputs.display_name }}
+          MOD_DESCRIPTION: GitHub release ${{ env.RELEASE_TAG }}
+        run: node .github/scripts/nexus-bootstrap-upload.mjs
+
+      - name: Upload new version to existing Nexus file
+        if: ${{ env.NEXUS_FILE_ID != '' }}
+        uses: Nexus-Mods/upload-action@c96019556046053aa26044b44396cd38929daf23
+        with:
+          api_key: ${{ secrets.NEXUS_API_KEY }}
+          file_id: ${{ env.NEXUS_FILE_ID }}
+          filename: ${{ steps.asset.outputs.path }}
+          version: ${{ steps.mod.outputs.version }}
+          display_name: ${{ steps.mod.outputs.display_name }}
+          description: GitHub release ${{ env.RELEASE_TAG }}
+          category: main
+          archive_existing_version: false
+          update_mod_version: true
