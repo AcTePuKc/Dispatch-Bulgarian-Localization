@@ -3,7 +3,7 @@
 Working Bulgarian localization workspace for Dispatch.
 
 The original scripts, documentation, and Bulgarian localization contributions
-are licensed under [CC BY-NC 4.0](LICENSE.md). This does not license the game
+are licensed under [CC BY 4.0](LICENSE.md). This does not license the game
 or any of its original assets.
 
 Keep machine-specific paths in an ignored local config file, not in this
