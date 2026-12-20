@@ -1,0 +1,252 @@
+[
+  {
+    "key": "/347271B044E8201319FDD6A45A9502B8",
+    "source": "+",
+    "target": "+"
+  },
+  {
+    "key": "/EF9E9AE642E5E8A5D95CE39DA4637267",
+    "source": "-",
+    "target": "-"
+  },
+  {
+    "key": "/CC4580E341982ACCB2A57EA430738ED9",
+    "source": "Add learned ability:",
+    "target": "Add learned ability:"
+  },
+  {
+    "key": "/A1395C2A49F972C9E095CDADEDFEE2A8",
+    "source": "Add stat point:",
+    "target": "Add stat point:"
+  },
+  {
+    "key": "/2FD77F9641935400429157A7C484D789",
+    "source": "Back",
+    "target": "Назад"
+  },
+  {
+    "key": "/4658607447F1A07C026922A2C5B6B19A",
+    "source": "Cancel",
+    "target": "Отказ"
+  },
+  {
+    "key": "/48C909B14026954C29F472AC383197DE",
+    "source": "Cancel",
+    "target": "Отказ"
+  },
+  {
+    "key": "/95E42096417D9BBE19135DA61216E678",
+    "source": "Distance from start of ribbon that the particle lies.",
+    "target": "Distance from start of ribbon that the particle lies."
+  },
+  {
+    "key": "/D66C48CF4B335787C7C52798B6FF3B59",
+    "source": "Episode Locked",
+    "target": "Епизодът е заключен"
+  },
+  {
+    "key": "/C0D869284959874D8D25F7A633CC5ADD",
+    "source": "Explicit order for linking particles within a ribbon. Particles of the same ribbon id will be connected into a ribbon in incrementing order of this attribute value.",
+    "target": "Explicit order for linking particles within a ribbon. Particles of the same ribbon id will be connected into a ribbon in incrementing order of this attribute value."
+  },
+  {
+    "key": "/70CB3B974E9079E9024DAEA035E40E00",
+    "source": "Export non mult 4",
+    "target": "Export non mult 4"
+  },
+  {
+    "key": "/7A25325C4E36897962AF939EA85388DA",
+    "source": "Hero Utility",
+    "target": "Hero Utility"
+  },
+  {
+    "key": "/DBC12AA84442F1B34A45E1A94D4AFE13",
+    "source": "Hero_Hexregion",
+    "target": "Hero_Hexregion"
+  },
+  {
+    "key": "/604224054A31EEE7ACF360B5132A1998",
+    "source": "Hex region",
+    "target": "Hex region"
+  },
+  {
+    "key": "/B574EE014672796392CC8E9C3775809E",
+    "source": "Hex remap",
+    "target": "Hex remap"
+  },
+  {
+    "key": "/9EC4B8D94A853E06B12EAB9053378896",
+    "source": "Imagine the texture having an arrow pointing up, this attribute makes the arrow point towards the alignment axis. Must be used with the SpriteRenderer's CustomAlignment Alignment option.",
+    "target": "Imagine the texture having an arrow pointing up, this attribute makes the arrow point towards the alignment axis. Must be used with the SpriteRenderer's CustomAlignment Alignment option."
+  },
+  {
+    "key": "/867AAF604116630C1E71D5B0429F78E4",
+    "source": "LockIn_Wave",
+    "target": "LockIn_Wave"
+  },
+  {
+    "key": "/A77F793A473389785A66B2B9FF262BFD",
+    "source": "Maintenance Utility",
+    "target": "Maintenance Utility"
+  },
+  {
+    "key": "/29483CB44D4F33964391ED855A5120F7",
+    "source": "Makes the surface of the sprite face towards a custom vector. Must be used with the SpriteRenderer's CustomFacingVector FacingMode option.",
+    "target": "Makes the surface of the sprite face towards a custom vector. Must be used with the SpriteRenderer's CustomFacingVector FacingMode option."
+  },
+  {
+    "key": "/1F09338F4D35C76074A719BBC6110181",
+    "source": "Mass is factored into the Solver Calculations (Solve Forces and Solve Rotational Forces) where forces are converted into a final velocity. The more massive a particle, the more force is required to move it. ",
+    "target": "Mass is factored into the Solver Calculations (Solve Forces and Solve Rotational Forces) where forces are converted into a final velocity. The more massive a particle, the more force is required to move it. "
+  },
+  {
+    "key": "/66285CC54420A7FB109003B186115ECB",
+    "source": "OK",
+    "target": "ОК"
+  },
+  {
+    "key": "/BE579FE14E65B3F3D60A07857541EA30",
+    "source": "OK",
+    "target": "ОК"
+  },
+  {
+    "key": "/C6019BA443063E74DD524D87EA5D9023",
+    "source": "Print non mult 4",
+    "target": "Print non mult 4"
+  },
+  {
+    "key": "/DD106F88471FF75536DF5C92CAE4D57A",
+    "source": "Rewind",
+    "target": "Връщане назад"
+  },
+  {
+    "key": "/9339694542B0865BFFE5E4B1B2D38F9C",
+    "source": "Scenario Utility",
+    "target": "Scenario Utility"
+  },
+  {
+    "key": "/6601F30B48BBCE7ABA7D5AA6D7F9EC9E",
+    "source": "Set All UserInterface2D to BC7",
+    "target": "Set All UserInterface2D to BC7"
+  },
+  {
+    "key": "/A4EA74CB4000E70CCA576790A5A69145",
+    "source": "Sets the ribbon width for a particle, in UE4 units.",
+    "target": "Sets the ribbon width for a particle, in UE4 units."
+  },
+  {
+    "key": "/B25FEBDC449DB8003D0A5C8E2ABB313E",
+    "source": "SkipAhead",
+    "target": "Прескочи напред"
+  },
+  {
+    "key": "/83F6AF1D4176D8372C7F3AA5769D1A82",
+    "source": "Sphere",
+    "target": "Sphere"
+  },
+  {
+    "key": "/6DCC33DA40B750965FD9B79BFA63A585",
+    "source": "Standard",
+    "target": "Стандартно"
+  },
+  {
+    "key": "/26CB8CC04A0CF16CB113A69743A40D61",
+    "source": "Starting this episode will skip unfinished episodes. Choices for skipped episodes will be randomly generated. This is not recommended for a first-time play experience!",
+    "target": "Започването на този епизод ще пропусне незавършените епизоди. Изборите за пропуснатите епизоди ще бъдат генерирани на случаен принцип. Не се препоръчва при първо изиграване!"
+  },
+  {
+    "key": "/8720B6D34617438BFB3658AEA59B5904",
+    "source": "The XYZ scale of the non-sprite based particle.",
+    "target": "The XYZ scale of the non-sprite based particle."
+  },
+  {
+    "key": "/AAF8B08F46862195289405B0BD5759BA",
+    "source": "The age in seconds divided by lifetime in seconds. Useful for animation as the value is between 0 and 1.",
+    "target": "The age in seconds divided by lifetime in seconds. Useful for animation as the value is between 0 and 1."
+  },
+  {
+    "key": "/3AA73A6E4CE2E543D73EF1A9F7799447",
+    "source": "The axis-angle rotation to be applied to the mesh particle.",
+    "target": "The axis-angle rotation to be applied to the mesh particle."
+  },
+  {
+    "key": "/B4ADE0C44EF2C8C81194739FC6E4ECBC",
+    "source": "The color of the particle.",
+    "target": "The color of the particle."
+  },
+  {
+    "key": "/88FAD3CF4942E69C61C64D979120A8EE",
+    "source": "The lifetime of a particle in seconds.",
+    "target": "The lifetime of a particle in seconds."
+  },
+  {
+    "key": "/A0BFD936491FC0E8C483CEB1D3126471",
+    "source": "The position of the particle.",
+    "target": "The position of the particle."
+  },
+  {
+    "key": "/DD9000804C89D94928CE1DB3F7CFE9A4",
+    "source": "The screen aligned roll of the particle in degrees.",
+    "target": "The screen aligned roll of the particle in degrees."
+  },
+  {
+    "key": "/B11AFBEF4D4966FDC4B52286BF0224BF",
+    "source": "The size of the sprite quad.",
+    "target": "The size of the sprite quad."
+  },
+  {
+    "key": "/41AF3FCB4EC2369F0BF21AB5FD536D62",
+    "source": "The velocity in cm/s of the particle.",
+    "target": "The velocity in cm/s of the particle."
+  },
+  {
+    "key": "/908CF9CA4AF63E42C7EBEC816FB3C5D9",
+    "source": "To rewind to this episode, please select a new save slot to copy into.",
+    "target": "За да се върнете към този епизод, изберете нов слот за запис, в който да копирате текущия."
+  },
+  {
+    "key": "/4D59E5E44A4DE0D71479B4A981728AA1",
+    "source": "To rewind to this scene, please select a new save slot to copy into.",
+    "target": "За да се върнете към тази сцена, изберете нов слот за запис, в който да копирате текущия."
+  },
+  {
+    "key": "/2B154E2F42B135FFBAB5AFAC92F9B995",
+    "source": "Used to drive the Particle Random node in the Material Editor. Without this set, any Particle Randoms will get 0.0.",
+    "target": "Used to drive the Particle Random node in the Material Editor. Without this set, any Particle Randoms will get 0.0."
+  },
+  {
+    "key": "/AEFD17604852F7EDA41BAAB144D427CD",
+    "source": "VO Utility",
+    "target": "VO Utility"
+  },
+  {
+    "key": "/230F43B341ECC76336847E8A1DC9D5D1",
+    "source": "debug wave",
+    "target": "debug wave"
+  },
+  {
+    "key": "/3BDFB3754A2366BACBE53484AFC2D578",
+    "source": "{0}: Refreshed all nodes.",
+    "target": "{0}: Refreshed all nodes."
+  },
+  {
+    "key": "/C29D043D41D7DF977BB622BDC6FD4D7E",
+    "source": "{0}: Refreshed variables.",
+    "target": "{0}: Refreshed variables."
+  },
+  {
+    "key": "/E3CD529A4797B1E73FF475959396D189",
+    "source": "{0}: compiled.",
+    "target": "{0}: compiled."
+  },
+  {
+    "key": "/A211185D45878F6C90F90CA431B12422",
+    "source": "{0}: removed unused nodes.",
+    "target": "{0}: removed unused nodes."
+  },
+  {
+    "key": "/3D5CC7324C2D296CB6D2C9B1536ABCF3",
+    "source": "{0}: removed {1} unused variables.",
+    "target": "{0}: removed {1} unused variables."
+  }
+]

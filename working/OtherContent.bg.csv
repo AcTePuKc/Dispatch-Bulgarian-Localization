@@ -1,0 +1,51 @@
+key,source,target
+/347271B044E8201319FDD6A45A9502B8,+,+
+/EF9E9AE642E5E8A5D95CE39DA4637267,-,-
+/CC4580E341982ACCB2A57EA430738ED9,Add learned ability:,Add learned ability:
+/A1395C2A49F972C9E095CDADEDFEE2A8,Add stat point:,Add stat point:
+/2FD77F9641935400429157A7C484D789,Back,Назад
+/4658607447F1A07C026922A2C5B6B19A,Cancel,Отказ
+/48C909B14026954C29F472AC383197DE,Cancel,Отказ
+/95E42096417D9BBE19135DA61216E678,Distance from start of ribbon that the particle lies.,Distance from start of ribbon that the particle lies.
+/D66C48CF4B335787C7C52798B6FF3B59,Episode Locked,Епизодът е заключен
+/C0D869284959874D8D25F7A633CC5ADD,Explicit order for linking particles within a ribbon. Particles of the same ribbon id will be connected into a ribbon in incrementing order of this attribute value.,Explicit order for linking particles within a ribbon. Particles of the same ribbon id will be connected into a ribbon in incrementing order of this attribute value.
+/70CB3B974E9079E9024DAEA035E40E00,Export non mult 4,Export non mult 4
+/7A25325C4E36897962AF939EA85388DA,Hero Utility,Hero Utility
+/DBC12AA84442F1B34A45E1A94D4AFE13,Hero_Hexregion,Hero_Hexregion
+/604224054A31EEE7ACF360B5132A1998,Hex region,Hex region
+/B574EE014672796392CC8E9C3775809E,Hex remap,Hex remap
+/9EC4B8D94A853E06B12EAB9053378896,"Imagine the texture having an arrow pointing up, this attribute makes the arrow point towards the alignment axis. Must be used with the SpriteRenderer's CustomAlignment Alignment option.","Imagine the texture having an arrow pointing up, this attribute makes the arrow point towards the alignment axis. Must be used with the SpriteRenderer's CustomAlignment Alignment option."
+/867AAF604116630C1E71D5B0429F78E4,LockIn_Wave,LockIn_Wave
+/A77F793A473389785A66B2B9FF262BFD,Maintenance Utility,Maintenance Utility
+/29483CB44D4F33964391ED855A5120F7,Makes the surface of the sprite face towards a custom vector. Must be used with the SpriteRenderer's CustomFacingVector FacingMode option.,Makes the surface of the sprite face towards a custom vector. Must be used with the SpriteRenderer's CustomFacingVector FacingMode option.
+/1F09338F4D35C76074A719BBC6110181,"Mass is factored into the Solver Calculations (Solve Forces and Solve Rotational Forces) where forces are converted into a final velocity. The more massive a particle, the more force is required to move it. ","Mass is factored into the Solver Calculations (Solve Forces and Solve Rotational Forces) where forces are converted into a final velocity. The more massive a particle, the more force is required to move it. "
+/66285CC54420A7FB109003B186115ECB,OK,ОК
+/BE579FE14E65B3F3D60A07857541EA30,OK,ОК
+/C6019BA443063E74DD524D87EA5D9023,Print non mult 4,Print non mult 4
+/DD106F88471FF75536DF5C92CAE4D57A,Rewind,Връщане назад
+/9339694542B0865BFFE5E4B1B2D38F9C,Scenario Utility,Scenario Utility
+/6601F30B48BBCE7ABA7D5AA6D7F9EC9E,Set All UserInterface2D to BC7,Set All UserInterface2D to BC7
+/A4EA74CB4000E70CCA576790A5A69145,"Sets the ribbon width for a particle, in UE4 units.","Sets the ribbon width for a particle, in UE4 units."
+/B25FEBDC449DB8003D0A5C8E2ABB313E,SkipAhead,Прескочи напред
+/83F6AF1D4176D8372C7F3AA5769D1A82,Sphere,Sphere
+/6DCC33DA40B750965FD9B79BFA63A585,Standard,Стандартно
+/26CB8CC04A0CF16CB113A69743A40D61,Starting this episode will skip unfinished episodes. Choices for skipped episodes will be randomly generated. This is not recommended for a first-time play experience!,Започването на този епизод ще пропусне незавършените епизоди. Изборите за пропуснатите епизоди ще бъдат генерирани на случаен принцип. Не се препоръчва при първо изиграване!
+/8720B6D34617438BFB3658AEA59B5904,The XYZ scale of the non-sprite based particle.,The XYZ scale of the non-sprite based particle.
+/AAF8B08F46862195289405B0BD5759BA,The age in seconds divided by lifetime in seconds. Useful for animation as the value is between 0 and 1.,The age in seconds divided by lifetime in seconds. Useful for animation as the value is between 0 and 1.
+/3AA73A6E4CE2E543D73EF1A9F7799447,The axis-angle rotation to be applied to the mesh particle.,The axis-angle rotation to be applied to the mesh particle.
+/B4ADE0C44EF2C8C81194739FC6E4ECBC,The color of the particle.,The color of the particle.
+/88FAD3CF4942E69C61C64D979120A8EE,The lifetime of a particle in seconds.,The lifetime of a particle in seconds.
+/A0BFD936491FC0E8C483CEB1D3126471,The position of the particle.,The position of the particle.
+/DD9000804C89D94928CE1DB3F7CFE9A4,The screen aligned roll of the particle in degrees.,The screen aligned roll of the particle in degrees.
+/B11AFBEF4D4966FDC4B52286BF0224BF,The size of the sprite quad.,The size of the sprite quad.
+/41AF3FCB4EC2369F0BF21AB5FD536D62,The velocity in cm/s of the particle.,The velocity in cm/s of the particle.
+/908CF9CA4AF63E42C7EBEC816FB3C5D9,"To rewind to this episode, please select a new save slot to copy into.","За да се върнете към този епизод, изберете нов слот за запис, в който да копирате текущия."
+/4D59E5E44A4DE0D71479B4A981728AA1,"To rewind to this scene, please select a new save slot to copy into.","За да се върнете към тази сцена, изберете нов слот за запис, в който да копирате текущия."
+/2B154E2F42B135FFBAB5AFAC92F9B995,"Used to drive the Particle Random node in the Material Editor. Without this set, any Particle Randoms will get 0.0.","Used to drive the Particle Random node in the Material Editor. Without this set, any Particle Randoms will get 0.0."
+/AEFD17604852F7EDA41BAAB144D427CD,VO Utility,VO Utility
+/230F43B341ECC76336847E8A1DC9D5D1,debug wave,debug wave
+/3BDFB3754A2366BACBE53484AFC2D578,{0}: Refreshed all nodes.,{0}: Refreshed all nodes.
+/C29D043D41D7DF977BB622BDC6FD4D7E,{0}: Refreshed variables.,{0}: Refreshed variables.
+/E3CD529A4797B1E73FF475959396D189,{0}: compiled.,{0}: compiled.
+/A211185D45878F6C90F90CA431B12422,{0}: removed unused nodes.,{0}: removed unused nodes.
+/3D5CC7324C2D296CB6D2C9B1536ABCF3,{0}: removed {1} unused variables.,{0}: removed {1} unused variables.

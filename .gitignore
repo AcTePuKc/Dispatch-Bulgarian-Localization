@@ -1,0 +1,51 @@
+# Local machine notes and private paths
+local-notes/
+config/*.local.psd1
+
+# Extracted official game files and generated reference tables
+source/
+reference/official-extract/
+reference/official-extract-current/
+reference/official-csv/
+reference/legacy-candidates/
+reference/legacy-paks/
+reference/external/
+reference/*.references.csv
+reference/*.references.json
+reference/fmod_*.json
+reference/ue4loctool.*.txt
+
+# Generated QA reports that may include official reference text
+working/*.qa.md
+working/*.gender-context.md
+working/*.review.md
+working/*.chunks/
+
+# Build output
+output/
+pak-output/
+pak-staging/
+working/*transcript-context*.md
+tools/filelist-*.txt
+tools/exports-source/
+tools/exports-bg/
+
+# Local binary tools copied/downloaded for convenience
+tools/*.exe
+tools/repak/
+tools/UE4SS/
+tools/xdelta3/
+tools/*.zip
+
+# Local extraction, comparison, and rebuild scratch files
+tmp-*
+working/_tmp_*
+working/*.after-rebuild.csv
+working/*.exported.csv
+working/*.before_*
+working/*.ru.csv
+104.ru.csv
+
+# Python caches
+__pycache__/
+*.pyc
